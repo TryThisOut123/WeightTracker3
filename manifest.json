@@ -1,0 +1,15 @@
+{
+  "name": "Richard Tracker",
+  "short_name": "RS WT",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ADD8E6",
+  "theme_color": "#347ab7"
+}
