@@ -145,7 +145,8 @@ function getFilteredEntries(filter){
   if(filter==='month'){ const start = new Date(); start.setMonth(now.getMonth()-1); return entries.filter(e=>new Date(e.date)>=start); }
   if(filter==='2month'){ const start = new Date(); start.setMonth(now.getMonth()-2); return entries.filter(e=>new Date(e.date)>=start); }
   if(filter==='ytd'){ const start = new Date(now.getFullYear(),0,1); return entries.filter(e=>new Date(e.date)>=start); }
-  if(filter==='lastyear'){ const start = new Date(); start.setFullYear(now.getFullYear()-1); return entries.filter(e=>new Date(e.date)>=start); }
+  <!--  if(filter==='lastyear'){ const start = new Date(); start.setFullYear(now.getFullYear()-1); return entries.filter(e=>new Date(e.date)>=start); } -->
+  if(filter === 'lastyear'){ const lastYear = currentYear - 1; const start = `${lastYear}-01-01`; const end = `${currentYear}-01-01`; return entries.filter(e => e.date >= start && e.date < end); }
   return entries;
 }
 function renderChart(filter='week'){
